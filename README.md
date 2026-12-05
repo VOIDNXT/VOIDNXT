@@ -19,4 +19,4 @@ Building tools that cut through the noise.
 
 ---
 
-[YouTube](https://youtube.com/@superangelguy) · [Ko-fi](https://ko-fi.com/superangelguy/tip)
+
